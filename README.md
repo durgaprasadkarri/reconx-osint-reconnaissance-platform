@@ -201,4 +201,3 @@ Rate limits: 5–30 req/min per endpoint per client IP (port scans 10/min, full 
 
 For authorized security assessments, education, and defensive use only.
 
-# reconx-osint-reconnaissance-platform

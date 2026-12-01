@@ -1,0 +1,46 @@
+{
+  "name": "nextjs-postgresql-template",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@types/psl": "^1.1.3",
+    "@types/validator": "^13.15.10",
+    "chart.js": "^4.6.1",
+    "dotenv": "17.3.1",
+    "drizzle-orm": "^0.45.2",
+    "google-libphonenumber": "^3.2.48",
+    "ipaddr.js": "^2.5.0",
+    "libphonenumber-js": "^1.13.17",
+    "next": "^16.4.6",
+    "pg": "^8.20.0",
+    "psl": "^1.15.0",
+    "react": "19.2.6",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "19.2.6",
+    "sharp": "^0.35.5",
+    "validator": "^13.15.35"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.17",
+    "@types/node": "22.19.15",
+    "@types/pg": "8.18.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.2",
+    "postcss": "8.5.23",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.15.18": true,
+    "es5-ext@0.10.64": true
+  }
+}
